@@ -6,7 +6,7 @@ export const metadata: Metadata = {
 };
 
 const CONTACT = "info@visualate.co.uk";
-const UPDATED = "30 November 2026";
+const UPDATED = "1 December 2026";
 
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
@@ -35,7 +35,8 @@ export default function MindArtPrivacy() {
           <p>
             None. Mind Art has no accounts, no sign-in, no analytics, no advertising and no
             tracking. The app does not send your drawings, recordings, settings or any other data
-            to us or to anyone else.
+            to us or to anyone else. (The one exception to the app being fully offline is the
+            optional video described below.)
           </p>
         </Section>
 
@@ -62,6 +63,18 @@ export default function MindArtPrivacy() {
             standard share sheet, and you pick where it goes (for example email or a messaging app).
             Anything shared this way is then handled by the app or service you choose, under its
             own privacy policy. Mind Art never shares anything unless you ask it to.
+          </p>
+        </Section>
+
+        <Section title="Video">
+          <p>
+            The About page includes an interview video hosted on YouTube. Nothing is loaded from
+            YouTube unless you tap play. When you do, the video is streamed by YouTube (Google),
+            which may collect information about that viewing under{" "}
+            <a className="text-gray-900 underline" href="https://policies.google.com/privacy">
+              Google&apos;s privacy policy
+            </a>
+            . Mind Art itself still collects nothing.
           </p>
         </Section>
 
